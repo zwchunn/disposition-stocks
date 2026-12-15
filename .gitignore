@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env*
+*.csv
+*.npz
+*.parquet
+*.zip
+*.xlsx
+*.pkl
+data/
+private/
+*.log
